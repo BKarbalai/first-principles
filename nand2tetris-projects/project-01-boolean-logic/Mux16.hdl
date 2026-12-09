@@ -1,0 +1,80 @@
+// This file is part of www.nand2tetris.org
+// and the book "The Elements of Computing Systems"
+// by Nisan and Schocken, MIT Press.
+// File name: projects/1/Mux16.hdl
+/**
+ * 16-bit multiplexor: 
+ * for i = 0, ..., 15:
+ * if (sel = 0) out[i] = a[i], else out[i] = b[i]
+ */
+CHIP Mux16 {
+    IN a[16], b[16], sel;
+    OUT out[16];
+
+    PARTS:
+    Nand(a=sel, b=sel, out=nsel);
+
+Nand(a=a[0], b=nsel, out=p0);
+Nand(a=sel, b=b[0], out=q0);
+Nand(a=p0, b=q0, out=out[0]);
+
+Nand(a=a[1], b=nsel, out=p1);
+Nand(a=sel, b=b[1], out=q1);
+Nand(a=p1, b=q1, out=out[1]);
+
+Nand(a=a[2], b=nsel, out=p2);
+Nand(a=sel, b=b[2], out=q2);
+Nand(a=p2, b=q2, out=out[2]);
+
+Nand(a=a[3], b=nsel, out=p3);
+Nand(a=sel, b=b[3], out=q3);
+Nand(a=p3, b=q3, out=out[3]);
+
+Nand(a=a[4], b=nsel, out=p4);
+Nand(a=sel, b=b[4], out=q4);
+Nand(a=p4, b=q4, out=out[4]);
+
+Nand(a=a[5], b=nsel, out=p5);
+Nand(a=sel, b=b[5], out=q5);
+Nand(a=p5, b=q5, out=out[5]);
+
+Nand(a=a[6], b=nsel, out=p6);
+Nand(a=sel, b=b[6], out=q6);
+Nand(a=p6, b=q6, out=out[6]);
+
+Nand(a=a[7], b=nsel, out=p7);
+Nand(a=sel, b=b[7], out=q7);
+Nand(a=p7, b=q7, out=out[7]);
+
+Nand(a=a[8], b=nsel, out=p8);
+Nand(a=sel, b=b[8], out=q8);
+Nand(a=p8, b=q8, out=out[8]);
+
+Nand(a=a[9], b=nsel, out=p9);
+Nand(a=sel, b=b[9], out=q9);
+Nand(a=p9, b=q9, out=out[9]);
+
+Nand(a=a[10], b=nsel, out=p10);
+Nand(a=sel, b=b[10], out=q10);
+Nand(a=p10, b=q10, out=out[10]);
+
+Nand(a=a[11], b=nsel, out=p11);
+Nand(a=sel, b=b[11], out=q11);
+Nand(a=p11, b=q11, out=out[11]);
+
+Nand(a=a[12], b=nsel, out=p12);
+Nand(a=sel, b=b[12], out=q12);
+Nand(a=p12, b=q12, out=out[12]);
+
+Nand(a=a[13], b=nsel, out=p13);
+Nand(a=sel, b=b[13], out=q13);
+Nand(a=p13, b=q13, out=out[13]);
+
+Nand(a=a[14], b=nsel, out=p14);
+Nand(a=sel, b=b[14], out=q14);
+Nand(a=p14, b=q14, out=out[14]);
+
+Nand(a=a[15], b=nsel, out=p15);
+Nand(a=sel, b=b[15], out=q15);
+Nand(a=p15, b=q15, out=out[15]);
+}

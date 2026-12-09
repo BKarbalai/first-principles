@@ -1,0 +1,41 @@
+// This file is part of www.nand2tetris.org
+// and the book "The Elements of Computing Systems"
+// by Nisan and Schocken, MIT Press.
+// File name: projects/1/Or8Way.hdl
+/**
+ * 8-way Or gate: 
+ * out = in[0] Or in[1] Or ... Or in[7]
+ */
+CHIP Or8Way {
+    IN in[8];
+    OUT out;
+
+    PARTS:
+    Nand(a=in[0], b=in[0], out=no0);
+    Nand(a=in[1], b=in[1], out=no1);
+    Nand(a=in[2], b=in[2], out=no2);
+    Nand(a=in[3], b=in[3], out=no3);
+    Nand(a=in[4], b=in[4], out=no4);
+    Nand(a=in[5], b=in[5], out=no5);
+    Nand(a=in[6], b=in[6], out=no6);
+    Nand(a=in[7], b=in[7], out=no7);
+
+    Nand(a=no0, b=no1, out=a);
+    Nand(a=no2, b=no3, out=b);
+    Nand(a=no4, b=no5, out=c);
+    Nand(a=no6, b=no7, out=d);
+
+Nand(a=a, b=a, out=na);
+Nand(a=b, b=b, out=nb);
+Nand(a=c, b=c, out=nc);
+Nand(a=d, b=d, out=nd);
+
+Nand(a=na, b=nb, out=final1);
+Nand(a=nc, b=nd, out=final2);
+
+Nand(a=final1, b=final1, out=nfinal1);
+Nand(a=final2, b=final2, out=nfinal2);
+
+Nand(a=nfinal1, b=nfinal2, out=out);
+
+}  

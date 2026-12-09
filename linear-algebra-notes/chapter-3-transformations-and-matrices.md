@@ -159,4 +159,4 @@ All figures below are grayscale crops of the vector drawings in the original PDF
 - Linear means lines stay lines and the origin stays put.
 
 ---
-[Index](README.md) | [← Previous](chapter-2-span-and-basis.md)
+[Index](README.md) | [← Previous](chapter-2-span-and-basis.md) | [Next →](chapter-4-matrix-multiplication.md)

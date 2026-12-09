@@ -30,7 +30,7 @@ Dates below are actual completions. Items move from Next to Now to Log with date
 - [x] Combinational Circuits — Sep 14, 2026 — notes: [combinational-circuits-notes/](combinational-circuits-notes/)
 - [x] Sequential Circuits — Oct 15, 2026 — notes: [sequential-circuits-notes/](sequential-circuits-notes/)
 - [x] Finite State Machines — Oct 17, 2026
-- [x] Nand2Tetris — Nov 26, 2026
+- [x] Nand2Tetris — Nov 26, 2026 — projects: [nand2tetris-projects/](nand2tetris-projects/)
 
 Pause: Feb to Mar 2026 for Ramadan. Recorded here rather than hidden.
 
@@ -93,6 +93,7 @@ Math and circuits bridge:
 
 ## Current Projects
 
+- [**Nand2Tetris Projects 0–6**](nand2tetris-projects/) — Hack computer showcase, completed Nov 2026
 - Horizon — Student OS — entry for Codédex Monthly Challenge: Back to School, Sep 2026 Live: https://horizonprime.vercel.app
 - [**Late to the Loop**](https://www.codedex.io/community/monthly-challenge/submission/ftI5MDOaTUksxHFVpSg1) — Tech Blog for Codédex October Monthly Challenge, Oct 2026
 - [**Can I learn a degree worth of EE before univeristy**](https://www.codedex.io/community/monthly-challenge/submission/D6fYMuXM0CExotjmhG4k) - Tech Blog (2) for Codédex October Monthly Challenge, Oct 2026
